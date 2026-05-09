@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pondy River Boating Demo</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Poppins',sans-serif;
+  background:#f4f7fb;
+  color:#111;
+}
+
+/* HERO */
+.hero{
+  height:90vh;
+  background:linear-gradient(rgba(0,0,0,0.55),rgba(0,0,0,0.7)),
+  url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e') center/cover;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  color:white;
+  padding:20px;
+}
+
+.hero h1{
+  font-size:55px;
+}
+
+.hero p{
+  margin-top:10px;
+  font-size:18px;
+}
+
+.btn{
+  margin-top:20px;
+  padding:14px 28px;
+  border-radius:30px;
+  text-decoration:none;
+  background:#00b894;
+  color:white;
+  font-weight:600;
+  display:inline-block;
+}
+
+section{
+  padding:70px 20px;
+  max-width:1200px;
+  margin:auto;
+}
+
+.title{
+  text-align:center;
+  margin-bottom:40px;
+}
+
+.title h2{
+  font-size:36px;
+}
+
+/* OFFER CARD */
+.offer{
+  background:white;
+  border-radius:20px;
+  padding:30px;
+  text-align:center;
+  box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+.offer h3{
+  color:#00b894;
+  font-size:30px;
+}
+
+.offer p{
+  margin-top:10px;
+}
+
+/* PACKAGES */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+}
+
+.card{
+  background:white;
+  border-radius:20px;
+  overflow:hidden;
+  box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+.card img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+}
+
+.card-content{
+  padding:20px;
+}
+
+.price{
+  color:#0984e3;
+  font-size:28px;
+  font-weight:bold;
+  margin-top:10px;
+}
+
+/* ADMIN PANEL */
+.admin{
+  background:#0f172a;
+  color:white;
+  border-radius:25px;
+  padding:40px;
+}
+
+.admin-box{
+  background:rgba(255,255,255,0.06);
+  padding:20px;
+  border-radius:15px;
+  margin-top:20px;
+}
+
+.admin input,
+.admin textarea{
+  width:100%;
+  padding:14px;
+  border:none;
+  border-radius:10px;
+  margin-top:10px;
+}
+
+.admin button{
+  margin-top:15px;
+  padding:12px 20px;
+  border:none;
+  border-radius:10px;
+  background:#00b894;
+  color:white;
+  font-weight:bold;
+}
+
+/* GALLERY */
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+
+.gallery img{
+  width:100%;
+  border-radius:20px;
+  height:250px;
+  object-fit:cover;
+}
+
+/* FOOTER */
+footer{
+  background:#0f172a;
+  color:white;
+  text-align:center;
+  padding:30px;
+  margin-top:50px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <h1>Pondy River Boating</h1>
+  <p>Customizable Demo Website</p>
+  <a href="#admin" class="btn">View Admin Demo</a>
+</div>
+
+<!-- OFFER -->
+<section>
+  <div class="offer">
+    <h3>🔥 Summer Offer - ₹399</h3>
+    <p>This offer can be changed anytime by the owner.</p>
+  </div>
+</section>
+
+<!-- PACKAGES -->
+<section>
+  <div class="title">
+    <h2>Boating Packages</h2>
+  </div>
+
+  <div class="grid">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+      <div class="card-content">
+        <h3>Speed Boat</h3>
+        <p>Fast river adventure ride.</p>
+        <div class="price">₹399</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1493558103817-58b2924bce98">
+      <div class="card-content">
+        <h3>Family Boat</h3>
+        <p>Comfortable family boating experience.</p>
+        <div class="price">₹799</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21">
+      <div class="card-content">
+        <h3>Sunset Ride</h3>
+        <p>Beautiful evening river cruise.</p>
+        <div class="price">₹999</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section>
+  <div class="title">
+    <h2>Gallery</h2>
+  </div>
+
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+    <img src="https://images.unsplash.com/photo-1493558103817-58b2924bce98">
+    <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21">
+  </div>
+</section>
+
+<!-- ADMIN DEMO -->
+<section id="admin">
+  <div class="title">
+    <h2>Owner Admin Panel Demo</h2>
+    <p>Only visible for the business owner</p>
+  </div>
+
+  <div class="admin">
+
+    <div class="admin-box">
+      <h3>Change Offer</h3>
+      <input type="text" placeholder="Offer Title">
+      <input type="text" placeholder="Offer Price">
+      <button>Save Offer</button>
+    </div>
+
+    <div class="admin-box">
+      <h3>Upload Images / Videos</h3>
+      <input type="file">
+      <button>Upload Media</button>
+    </div>
+
+    <div class="admin-box">
+      <h3>Edit Package Price</h3>
+      <input type="text" placeholder="Package Name">
+      <input type="text" placeholder="New Price">
+      <button>Update Price</button>
+    </div>
+
+    <div class="admin-box">
+      <h3>Add New Package</h3>
+      <input type="text" placeholder="Package Title">
+      <textarea placeholder="Package Description"></textarea>
+      <button>Add Package</button>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  © 2026 Pondy River Boating Demo Website
+</footer>
+
+</body>
+</html>
